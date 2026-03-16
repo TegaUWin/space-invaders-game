@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini Space Invaders</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #081120;
+      color: #fff;
+      text-align: center;
+    }
+
+    h1 {
+      margin: 16px 0 8px;
+    }
+
+    .hud {
+      display: flex;
+      justify-content: center;
+      gap: 24px;
+      margin-bottom: 12px;
+      font-size: 18px;
+    }
+
+    .buttons {
+      margin-bottom: 12px;
+    }
+
+    button {
+      padding: 10px 16px;
+      margin: 0 6px;
+      border: none;
+      border-radius: 8px;
+      background: #1d4ed8;
+      color: white;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    button:hover {
+      background: #2563eb;
+    }
+
+    canvas {
+      background: #000814;
+      border: 2px solid #334155;
+      max-width: 95vw;
+      height: auto;
+    }
+
+    #message {
+      margin-top: 12px;
+      font-size: 18px;
+      min-height: 24px;
+    }
+
+    .help {
+      margin: 14px auto;
+      max-width: 700px;
+      color: #cbd5e1;
+    }
+  </style>
+</head>
+<body>
+  <h1>Mini Space Invaders</h1>
+
+  <div class="hud">
+    <div>Score: <span id="score">0</span></div>
+    <div>Lives: <span id="lives">3</span></div>
+    <div>Wave: <span id="wave">1</span></div>
+  </div>
+
+  <div class="buttons">
+    <button id="startBtn">Start</button>
+    <button id="resetBtn">Reset</button>
+  </div>
+
+  <canvas id="gameCanvas" width="900" height="600"></canvas>
+
+  <div id="message">Press Start to play</div>
+
+  <div class="help">
+    Move with A/D or Left/Right. Shoot with Space.
+    Clear all enemies to advance to the next wave.
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
